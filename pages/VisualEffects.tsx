@@ -1,0 +1,10 @@
+import React from 'react';
+import { Sticker, Scissors, Laugh, UserCheck, History, Bot } from 'lucide-react';
+import { GenericImageTool } from '../components/Tools';
+
+export const StickerTool = (props: any) => <GenericImageTool {...props} featureName="sticker" promptTemplate="Die-cut sticker of {prompt}. White border, vector style, cute." inputs={[{ key: 'prompt', label: 'Deskripsi Stiker', type: 'text' }]} buttonLabel="Buat Stiker" icon={<Sticker size={20}/>} />;
+export const HairTool = (props: any) => <GenericImageTool {...props} featureName="hair" fileRequired={true} promptTemplate="Change hair style to {style}. Keep face same." inputs={[{ key: 'style', label: 'Gaya Rambut', type: 'text' }]} buttonLabel="Ubah Rambut" icon={<Scissors size={20}/>} />;
+export const ExpressionTool = (props: any) => <GenericImageTool {...props} featureName="expression" fileRequired={true} promptTemplate="Change facial expression to {expr}. Keep identity." inputs={[{ key: 'expr', label: 'Ekspresi', type: 'text' }]} buttonLabel="Ubah Ekspresi" icon={<Laugh size={20}/>} />;
+export const PoseFashionTool = (props: any) => <GenericImageTool {...props} featureName="pose" fileRequired={true} promptTemplate="Change pose to {pose}. Keep outfit." inputs={[{ key: 'pose', label: 'Gaya Pose', type: 'text' }]} buttonLabel="Ubah Pose" icon={<UserCheck size={20}/>} />;
+export const StoryUpdateTool = (props: any) => <GenericImageTool {...props} featureName="story-update" ratioStr="9:16" promptTemplate="Instagram Story background about {topic}. Aesthetic." inputs={[{ key: 'topic', label: 'Topik Story', type: 'text' }]} buttonLabel="Buat Story" icon={<History size={20}/>} />;
+export const MascotGenTool = (props: any) => <GenericImageTool {...props} featureName="mascot" ratioStr="1:1" promptTemplate="Mascot character for {brand}. {desc}. 3D Render style." inputs={[{ key: 'brand', label: 'Nama Brand', type: 'text' }, { key: 'desc', label: 'Deskripsi Karakter', type: 'text' }]} buttonLabel="Buat Maskot" icon={<Bot size={20}/>} />;
